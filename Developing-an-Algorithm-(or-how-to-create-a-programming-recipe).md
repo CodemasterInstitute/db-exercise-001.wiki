@@ -30,21 +30,17 @@ The Bold verbs and adverbs establish the actions that need to be performed. The 
 
 This can be seen in diagram format below:
 
-> INPUT|PROCESSING|OUTPUT
-
->Three numbers|Read three numbers|Total
+>       INPUT         |    PROCESSING          |    OUTPUT
+>       Three numbers |    Read three numbers  |    Total
 
 Variables should have meaningful names that describe the variable. A variable is just a method of identifying a particular storage location in a computer.
 
 Our diagram with more meaningful names is:
 
->INPUT     |    PROCESSING        |       OUTPUT
-
-> number1   |    Read three numbers   |    total
-
-> number2    |   Add numbers together
-
-> number3   |    Print total number
+>      INPUT     |    PROCESSING           |    OUTPUT
+>      number1   |    Read three numbers   |    total
+>      number2   |   Add numbers together  |
+>      number3   |    Print total number   |
 
 ## Your Turn
 In the following exercises identify the Inputs, Outputs and Process for each problem.
@@ -53,27 +49,20 @@ In the following exercises identify the Inputs, Outputs and Process for each pro
 
 A program is required to read in the maximum and minimum temperatures on a particular day and calculate and print the average temperature.
 
-INPUT  PROCESSING  OUTPUT
-
-
-
-
-
-
-
+>      INPUT    |    PROCESSING   |   OUTPUT
+>               |                 |
+>               |                 |
+>               |                 |
+>               |                 |
 
 ### Exercise 2:
 A program is required to read in an amount of a purchase in cents which is not to exceed one dollar. The change from one dollar is then calculated and printed as the most compact set of change (i.e. the fewest coins). It is assumed that denominations available are; 50 cents, 20 cents, 10 cents and 5 cents.
 
-
-INPUT   PROCESSING   OUTPUT
-
-
-
-
-
-
-
+>      INPUT    |    PROCESSING   |   OUTPUT
+>               |                 |
+>               |                 |
+>               |                 |
+>               |                 |
 
 ## Designing a solution algorithm
 
@@ -83,13 +72,10 @@ This is a trial and error process and there may be more than one solution to the
 
 Let us look at our example:
 
->INPUT     |    PROCESSING        |       OUTPUT
-
-> number1   |    Read three numbers   |    total
-
-> number2    |   Add numbers together
-
-> number3   |    Print total number
+>      INPUT     |    PROCESSING           |    OUTPUT
+>      number1   |    Read three numbers   |    total
+>      number2   |   Add numbers together  |
+>      number3   |    Print total number   |
 
 ***Solution algorithm***
 
@@ -104,7 +90,7 @@ This solution uses what is called a sequence control structure. In other words, 
 # Your Turn
 Using the solution above as a guide, create solutions for the previous two exercises.
 
-# Consolidation Exercises
+***Consolidation Exercises***
 The following problems require you to provide the following:
 * Define the problem by constructing a defining diagram to identify the inputs outputs and processing required and
 * Create a solution that equates to the defining diagram
